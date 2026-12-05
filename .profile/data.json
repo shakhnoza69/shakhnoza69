@@ -1,5 +1,5 @@
 {
- "key": "aeca9090",
+ "key": "fbce7cef",
  "stars": 0,
  "contributions": 27,
  "repos": 1,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
